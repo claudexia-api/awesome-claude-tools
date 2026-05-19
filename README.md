@@ -96,8 +96,9 @@ Tools for evaluating Claude-powered apps and agents.
 
 ## Observability
 
-Tracing, logging, and analytics for Claude API usage.
+Tracing, logging, and analytics for Claude API usage and Claude-powered developer workflows.
 
+- [agenttrace](https://github.com/luoyuctl/agenttrace) — Local TUI for Claude Code and AI coding agent session cost, tokens, latency, failures, and reports.
 - [Langfuse](https://langfuse.com/) — Open-source LLM observability and evals.
 - [Helicone](https://www.helicone.ai/) — LLM observability with caching and gateway.
 - [Phoenix (Arize)](https://phoenix.arize.com/) — Open-source LLM observability and evals.
