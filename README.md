@@ -67,6 +67,7 @@ Anthropic's open protocol for connecting Claude to your tools and data.
 - [Model Context Protocol](https://modelcontextprotocol.io/) — Spec, SDKs, and reference servers.
 - [MCP servers (official)](https://github.com/modelcontextprotocol/servers) — Reference servers for filesystem, GitHub, Slack, Postgres, and more.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — Community-curated list of MCP servers.
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) — On-chain trust scoring MCP for AI agent wallets on Solana. Free `score_agent`, `preflight_check`; paid `get_trust_receipt` via x402.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) — Build MCP servers and clients in TS.
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) — Build MCP servers and clients in Python.
 
