@@ -80,6 +80,7 @@ Routers, proxies, and managed gateways that serve Claude.
 - [Helicone](https://www.helicone.ai/) — LLM observability and gateway.
 - [Portkey](https://portkey.ai/) — AI gateway with caching, fallbacks, observability.
 - [Requesty](https://requesty.ai/) — Multi-model router with smart fallback across 150+ models.
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway in Go (Kratos) and React with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - [Anthropic Direct](https://www.anthropic.com/api) — Official Anthropic API (US/EU only, regional restrictions apply).
 - [AWS Bedrock](https://aws.amazon.com/bedrock/) — Claude on AWS with IAM, VPC, enterprise contracts.
 - [Google Vertex AI](https://cloud.google.com/vertex-ai) — Claude on GCP with IAM, VPC, Gemini coexistence.
